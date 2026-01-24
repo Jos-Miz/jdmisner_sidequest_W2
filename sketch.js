@@ -137,13 +137,6 @@ function draw() {
 
   // --- Draw the animated blob ---
   blob3.t += blob3.tSpeed;
-
-  blob3.wobble = lerp(
-    blob3.wobble,
-    abs(blob3.vx) > 0.2 || !blob3.onGround ? 26 : 18,
-    0.15,
-  );
-
   drawBlobCircle(blob3);
 
   // --- HUD ---
