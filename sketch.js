@@ -63,12 +63,12 @@ function setup() {
 }
 
 function draw() {
-  background(240);
+  background(255, 250, 210);
 
   // --- Draw all platforms ---
-  fill(200);
+  fill(245, 180, 210);
   for (const p of platforms) {
-    rect(p.x, p.y, p.w, p.h);
+    rect(p.x, p.y, p.w, p.h, 6);
   }
 
   // --- Input: left/right movement ---
