@@ -9,7 +9,7 @@ let blob3 = {
 
   // Visual properties
   r: 26, // Base radius
-  points: 10, // Number of points used to draw the blob
+  points: 4, // Number of points used to draw the blob
   wobble: 22, // Edge deformation amount
   wobbleFreq: 1.6,
 
