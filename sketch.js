@@ -9,23 +9,23 @@ let blob3 = {
 
   // Visual properties
   r: 26, // Base radius
-  points: 5, // Number of points used to draw the blob
-  wobble: 15, // Edge deformation amount
-  wobbleFreq: 0.9,
+  points: 10, // Number of points used to draw the blob
+  wobble: 22, // Edge deformation amount
+  wobbleFreq: 1.6,
 
   // Time values for breathing animation
   t: 0,
-  tSpeed: 0.01,
+  tSpeed: 0.03,
 
   // Physics: velocity
   vx: 0, // Horizontal velocity
   vy: 0, // Vertical velocity
 
   // Movement tuning
-  accel: 0.55, // Horizontal acceleration
-  maxRun: 4.0, // Maximum horizontal speed
-  gravity: 0.65, // Downward force
-  jumpV: -11.0, // Initial jump impulse
+  accel: 0.75, // Horizontal acceleration
+  maxRun: 5.2, // Maximum horizontal speed
+  gravity: 0.55, // Downward force
+  jumpV: -14.5, // Initial jump impulse
 
   // State
   onGround: false, // True when standing on a platform
@@ -154,7 +154,7 @@ function overlap(a, b) {
 
 // Draws the blob using Perlin noise for a soft, breathing effect
 function drawBlobCircle(b) {
-  fill(20, 120, 255);
+  fill(255, 80, 170);
   beginShape();
 
   for (let i = 0; i < b.points; i++) {
