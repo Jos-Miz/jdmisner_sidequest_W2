@@ -7,33 +7,24 @@ GBDA302 Week 2 Example 3: Platforms (AABB Collisions)
 ## Authors
 
 Karen Cochrane and David Han
+Modified and documented by Jostlynn Misner
 
 ---
 
 ## Description
 
-Adds several rectangular platforms. The blob is drawn as a noisy circle but collides using a simple axis-aligned bounding box (AABB). X and Y are resolved separately to keep behaviour predictable and teachable.
+For this submission, I focused on expressing excitement and joy through motion and visual design rather than adding new gameplay mechanics. The blob’s movement, animation, and environment were adjusted to feel more bouncy, lively, and playful following the original collision logic.
 
 ---
 
-## Learning Goals
+## Design Intent
 
-Learning Goals:
-
-- Convert a circular sprite to an AABB for collision
-- Implement overlap test and push-out resolution
-- Manage grounded state only when landing on top faces
-
----
-
-## Assets
-
-N/A
+The primary goal of my redesign was to communicate an excited, joyful emotion through motion and aesthetics. To achieve this, I increased jump height and movement speed to create a more energetic feel, increased the blob’s wobble and animation frequency to make it feel lively and expressive, and used a pastel colour palette (soft yellow background and pink platforms) to reinforce a happy, playful mood.
 
 ---
 
 ## GenAI
 
-The code was written by Dr. Karen Cochrane but she used GenAI to write the comments.
+The codebase was pre-written for GBDA 302 and was selectively edited using ChatGPT (GPT 5.2) for debugging support and guidance on modifying existing values (movement, animation, and colour) without altering core collision logic. All final decisions, testing, and implementations were completed by the author.
 
 ---
